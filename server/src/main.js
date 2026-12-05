@@ -18,6 +18,9 @@ export function buildServer({ limits, dataDir, turn, now = Date.now, log = (m) =
   const server = http.createServer(async (req, res) => {
     const ip = (req.headers['x-forwarded-for'] ?? req.socket.remoteAddress ?? '').toString().split(',')[0].trim();
     const u = new URL(req.url, 'http://x'); const p = u.pathname.split('/').filter(Boolean); const tok = req.headers['x-device'];
+    // The web app (another origin) calls this API from the browser: allow it. No cookies are used, so '*' is safe; access is by device token and unguessable file ids.
+    res.setHeader('access-control-allow-origin', '*'); res.setHeader('access-control-allow-headers', 'x-device, x-part-sha256, content-type'); res.setHeader('access-control-allow-methods', 'GET, POST, PUT, DELETE, OPTIONS'); res.setHeader('access-control-max-age', '86400');
+    if (req.method === 'OPTIONS') { res.writeHead(204); return res.end(); }
     try {
       if (req.method === 'GET' && u.pathname === '/health') return send(res, { status: 200, body: { ok: true } });
       if (p[0] !== 'v1') return send(res, { status: 404, error: 'Not found' });

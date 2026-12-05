@@ -1,12 +1,41 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BigSend – download</title>
-<style>body{font-family:system-ui,sans-serif;max-width:480px;margin:12vh auto;padding:0 20px;text-align:center;color:#1b1b1f}
-a.b{display:inline-block;margin:24px 0 8px;padding:16px 28px;background:#2b59c3;color:#fff;border-radius:12px;text-decoration:none;font-size:18px}
-small{color:#666;display:block;margin-top:14px;line-height:1.5}</style></head>
-<body><h1>BigSend</h1><p>Send very large files, and resume if the connection drops. Free. No account, no ads.</p>
-<a class="b" id="dl" href="BigSend-latest.apk">Download for Android</a>
-<small id="v">Version 0.7.0</small>
-<small>Android 8 or newer. When Android asks, allow installing from this source. The file's SHA-256 is in <a href="version.json">version.json</a>.</small>
-<script>fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.versionName+(j.notes?' – '+j.notes:'')}).catch(()=>{})</script>
-</body></html>
+<title>BigSend</title><meta name="theme-color" content="#2b59c3"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;color:#1b1b1f;background:#f6f7fb}
+main{max-width:520px;margin:0 auto;padding:20px}h1{margin:8px 0 2px}p.s{margin:0 0 16px;color:#555}
+nav{display:flex;gap:6px;margin-bottom:14px}nav button{flex:1;padding:11px;border:0;border-radius:10px;background:#e3e6f0;font-size:15px}nav button.on{background:#2b59c3;color:#fff}
+.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 4px #0001}.hide{display:none}
+.btn{display:block;width:100%;padding:14px;border:0;border-radius:12px;background:#2b59c3;color:#fff;font-size:17px;text-align:center;text-decoration:none;margin-top:12px}.btn[disabled]{opacity:.5}
+.btn.alt{background:#e3e6f0;color:#1b1b1f}input[type=text]{width:100%;padding:12px;border:1px solid #c9cde0;border-radius:10px;font-size:15px;margin-top:8px}
+progress{width:100%;height:14px;margin-top:12px}.msg{margin-top:12px;line-height:1.45}.err{color:#b3261e}.ok{color:#146c2e}
+small{display:block;color:#666;margin-top:12px;line-height:1.5}code{word-break:break-all;background:#eef0f7;padding:2px 5px;border-radius:5px}
+</style></head><body><main>
+<h1>BigSend</h1><p class="s">Big files, encrypted in your browser. Free. No account.</p>
+<nav><button data-t="send" class="on">Send</button><button data-t="recv">Receive</button><button data-t="app">Get the app</button></nav>
+
+<section id="send" class="card">
+  <input type="file" id="file">
+  <button class="btn" id="goSend" disabled>Encrypt and upload</button>
+  <progress id="upBar" class="hide" max="100" value="0"></progress>
+  <div id="upMsg" class="msg"></div>
+  <div id="share" class="hide"><p class="msg">Share this link. <b>Whoever has it can open the file</b> (the key is inside the link after the <code>#</code>, and is never sent to any server).</p>
+    <input type="text" id="shareLink" readonly><button class="btn alt" id="copy">Copy link</button></div>
+  <small>The file is encrypted here, before it leaves your device. The helper only keeps scrambled data for 48 hours, then deletes it. Free limit 2 GB per file.</small>
+</section>
+
+<section id="recv" class="card hide">
+  <input type="text" id="recvLink" placeholder="Paste the share link">
+  <button class="btn" id="goRecv">Download</button>
+  <progress id="dnBar" class="hide" max="100" value="0"></progress>
+  <div id="dnMsg" class="msg"></div>
+  <small>Everything is checked: each part and the whole file must match, or nothing is saved.</small>
+</section>
+
+<section id="app" class="card hide">
+  <p>Nearby transfer (same Wi-Fi, no size limit) and resume after a drop need the Android app.</p>
+  <a class="btn" id="apk" href="BigSend-latest.apk">Download for Android</a><small id="ver"></small>
+  <button class="btn alt hide" id="install">Install this web app</button>
+  <small>Android 8 or newer. When Android asks, allow installing from this source.</small>
+</section>
+</main><script type="module" src="app.js"></script></body></html>
