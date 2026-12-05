@@ -1,41 +1,66 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BigSend</title><meta name="theme-color" content="#2b59c3"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<title>BigSend – send very large files, free</title><meta name="description" content="Send big files with end-to-end encryption. Free, no account, no ads."><meta name="theme-color" content="#2b59c3"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
-*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;color:#1b1b1f;background:#f6f7fb}
-main{max-width:520px;margin:0 auto;padding:20px}h1{margin:8px 0 2px}p.s{margin:0 0 16px;color:#555}
-nav{display:flex;gap:6px;margin-bottom:14px}nav button{flex:1;padding:11px;border:0;border-radius:10px;background:#e3e6f0;font-size:15px}nav button.on{background:#2b59c3;color:#fff}
-.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 4px #0001}.hide{display:none}
-.btn{display:block;width:100%;padding:14px;border:0;border-radius:12px;background:#2b59c3;color:#fff;font-size:17px;text-align:center;text-decoration:none;margin-top:12px}.btn[disabled]{opacity:.5}
-.btn.alt{background:#e3e6f0;color:#1b1b1f}input[type=text]{width:100%;padding:12px;border:1px solid #c9cde0;border-radius:10px;font-size:15px;margin-top:8px}
-progress{width:100%;height:14px;margin-top:12px}.msg{margin-top:12px;line-height:1.45}.err{color:#b3261e}.ok{color:#146c2e}
-small{display:block;color:#666;margin-top:12px;line-height:1.5}code{word-break:break-all;background:#eef0f7;padding:2px 5px;border-radius:5px}
-</style></head><body><main>
-<h1>BigSend</h1><p class="s">Big files, encrypted in your browser. Free. No account.</p>
-<nav><button data-t="send" class="on">Send</button><button data-t="recv">Receive</button><button data-t="app">Get the app</button></nav>
+:root{--b:#2b59c3;--b2:#1f3f94;--ink:#14161f;--mut:#5b6073;--bg:#f4f6fc;--line:#dfe3f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:var(--b)}.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;color:var(--ink)}.logo img{width:32px;height:32px;border-radius:8px}
+nav.top{display:flex;gap:6px;align-items:center}nav.top a,nav.top button{padding:9px 14px;border-radius:10px;border:0;background:none;color:var(--ink);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+nav.top a:hover,nav.top button:hover{background:var(--bg)}nav.top .cta{background:var(--b);color:#fff}nav.top .cta:hover{background:var(--b2)}
+.hero{background:linear-gradient(160deg,#eef2ff 0%,#fff 60%);padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}h1 span{color:var(--b)}
+.lead{font-size:19px;color:var(--mut);margin:0 0 22px}.pills{display:flex;flex-wrap:wrap;gap:8px}.pills b{font-weight:600;font-size:14px;background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 50px #2b59c322;padding:8px}
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:14px;padding:4px}.tabs button{flex:1;padding:11px;border:0;border-radius:11px;background:none;font:inherit;font-weight:700;color:var(--mut);cursor:pointer}.tabs button.on{background:#fff;color:var(--b);box-shadow:0 1px 4px #0002}
+.pane{padding:20px 16px 16px}.hide{display:none!important}
+.drop{border:2px dashed #aab6e6;border-radius:16px;padding:34px 16px;text-align:center;background:#f8f9ff;cursor:pointer;transition:.15s}.drop.over,.drop:hover{border-color:var(--b);background:#eef2ff}
+.drop .ic{font-size:34px}.drop strong{display:block;margin:6px 0 2px;font-size:17px}.drop small{color:var(--mut)}#file{display:none}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:var(--b);color:#fff;font:inherit;font-size:17px;font-weight:700;text-align:center;text-decoration:none;margin-top:14px;cursor:pointer}.btn:hover{background:var(--b2)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.alt{background:var(--bg);color:var(--ink)}.btn.alt:hover{background:#e3e7f5}
+input[type=text]{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;font:inherit;margin-top:10px}
+progress{width:100%;height:12px;margin-top:14px;accent-color:var(--b)}.msg{margin-top:12px;font-size:15px}.err{color:#b3261e}.ok{color:#146c2e}
+.note{display:block;color:var(--mut);margin-top:12px;font-size:13px}code{word-break:break-all;background:#eef0f7;padding:1px 6px;border-radius:6px}
+section.s{padding:64px 0}section.s.alt{background:var(--bg)}h2{font-size:32px;margin:0 0 8px;letter-spacing:-.01em}.sub{color:var(--mut);margin:0 0 30px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:8px 0 6px;font-size:19px}.card p{margin:0;color:var(--mut)}.card .n{width:34px;height:34px;border-radius:50%;background:var(--b);color:#fff;display:grid;place-items:center;font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.two .card .btn{margin-top:16px}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){.hero .wrap,.grid,.two{grid-template-columns:1fr}.hero{padding-top:32px}nav.top a.h{display:none}}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="#top"><img src="icon-192.png" alt="">BigSend</a>
+<nav class="top"><a class="h" href="#how">How it works</a><a class="h" href="#app">Android app</a><button id="install" class="hide">Install web app</button><a class="cta" href="#top" id="goApp">Send a file</a></nav></div></header>
 
-<section id="send" class="card">
-  <input type="file" id="file">
-  <button class="btn" id="goSend" disabled>Encrypt and upload</button>
-  <progress id="upBar" class="hide" max="100" value="0"></progress>
-  <div id="upMsg" class="msg"></div>
-  <div id="share" class="hide"><p class="msg">Share this link. <b>Whoever has it can open the file</b> (the key is inside the link after the <code>#</code>, and is never sent to any server).</p>
-    <input type="text" id="shareLink" readonly><button class="btn alt" id="copy">Copy link</button></div>
-  <small>The file is encrypted here, before it leaves your device. The helper only keeps scrambled data for 48 hours, then deletes it. Free limit 2 GB per file.</small>
-</section>
+<div class="hero" id="top"><div class="wrap">
+  <div><h1>Send very large files.<br><span>Private by design.</span></h1>
+    <p class="lead">Your file is encrypted in your browser before it leaves your device. Share one link. Free, no account, no ads.</p>
+    <div class="pills"><b>🔒 End-to-end encrypted</b><b>🆓 Free</b><b>🚫 No sign-up</b><b>📦 Up to 2 GB</b></div></div>
+  <div class="panel">
+    <div class="tabs"><button data-t="send" class="on">Send</button><button data-t="recv">Receive</button></div>
+    <div id="send" class="pane">
+      <label class="drop" id="drop" for="file"><div class="ic">⬆️</div><strong id="dropTitle">Drop a file here or click to choose</strong><small id="dropSub">Up to 2 GB per file</small></label>
+      <input type="file" id="file">
+      <button class="btn" id="goSend" disabled>Encrypt and upload</button>
+      <progress id="upBar" class="hide" max="100" value="0"></progress><div id="upMsg" class="msg"></div>
+      <div id="share" class="hide"><p class="msg"><b>Share this link.</b> Anyone who has it can open the file. The key is after the <code>#</code> and is never sent to any server.</p>
+        <input type="text" id="shareLink" readonly><button class="btn alt" id="copy">Copy link</button></div>
+      <span class="note">Stored encrypted on the helper for 48 hours, then deleted.</span></div>
+    <div id="recv" class="pane hide">
+      <input type="text" id="recvLink" placeholder="Paste the share link here"><button class="btn" id="goRecv">Download</button>
+      <progress id="dnBar" class="hide" max="100" value="0"></progress><div id="dnMsg" class="msg"></div>
+      <span class="note">Every part and the whole file are checked. If anything doesn't match, nothing is saved.</span></div>
+  </div></div></div>
 
-<section id="recv" class="card hide">
-  <input type="text" id="recvLink" placeholder="Paste the share link">
-  <button class="btn" id="goRecv">Download</button>
-  <progress id="dnBar" class="hide" max="100" value="0"></progress>
-  <div id="dnMsg" class="msg"></div>
-  <small>Everything is checked: each part and the whole file must match, or nothing is saved.</small>
-</section>
+<section class="s" id="how"><div class="wrap"><h2>How it works</h2><p class="sub">Three steps. The server never sees what is inside your file.</p>
+  <div class="grid"><div class="card"><div class="n">1</div><h3>Pick a file</h3><p>It is split into parts and locked with a fresh random key on your device.</p></div>
+  <div class="card"><div class="n">2</div><h3>Share the link</h3><p>The link carries the key. Send it any way you like. We never get the key.</p></div>
+  <div class="card"><div class="n">3</div><h3>They download</h3><p>The other side unlocks, checks every part, and saves the file. It is deleted from storage after 48 hours.</p></div></div></div></section>
 
-<section id="app" class="card hide">
-  <p>Nearby transfer (same Wi-Fi, no size limit) and resume after a drop need the Android app.</p>
-  <a class="btn" id="apk" href="BigSend-latest.apk">Download for Android</a><small id="ver"></small>
-  <button class="btn alt hide" id="install">Install this web app</button>
-  <small>Android 8 or newer. When Android asks, allow installing from this source.</small>
-</section>
-</main><script type="module" src="app.js"></script></body></html>
+<section class="s alt" id="app"><div class="wrap"><h2>Get BigSend</h2><p class="sub">The Android app has no size limit nearby, and resumes after a dropped connection.</p>
+  <div class="two"><div class="card"><h3>📱 Android app</h3><p id="ver">Nearby transfer on the same Wi-Fi, plus this web transfer.</p><a class="btn" id="apk" href="BigSend-latest.apk">Download APK</a><span class="note">Android 8 or newer. Allow installing from this source when asked.</span></div>
+  <div class="card"><h3>🌐 Use it here</h3><p>This page works on any computer or phone. Install it to your home screen or desktop from the button at the top, or your browser's menu.</p><a class="btn alt" href="#top">Send a file now</a></div></div></div></section>
+
+<footer><div class="wrap"><span>BigSend · free and open source · no accounts, ads or analytics</span><a href="https://github.com/MADHAVAN-ZIPNOW/bigsend">Source code</a></div></footer>
+<script type="module" src="app.js"></script></body></html>

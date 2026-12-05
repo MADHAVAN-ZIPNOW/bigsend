@@ -6,11 +6,15 @@ const helper = new Helper(HELPER, token);
 const say = (el, text, cls = '') => { el.textContent = text; el.className = 'msg ' + cls; };
 const mb = (n) => (n / 1048576).toFixed(n > 1e9 ? 0 : 1) + ' MB';
 
-for (const b of document.querySelectorAll('nav button')) b.onclick = () => show(b.dataset.t);
-function show(t) { for (const b of document.querySelectorAll('nav button')) b.classList.toggle('on', b.dataset.t === t); for (const s of ['send', 'recv', 'app']) $(s).classList.toggle('hide', s !== t); }
+for (const b of document.querySelectorAll('.tabs button')) b.onclick = () => show(b.dataset.t);
+function show(t) { for (const b of document.querySelectorAll('.tabs button')) b.classList.toggle('on', b.dataset.t === t); for (const s of ['send', 'recv']) $(s).classList.toggle('hide', s !== t); }
 
 // ---- send ----
-$('file').onchange = () => { $('goSend').disabled = !$('file').files[0]; $('share').classList.add('hide'); say($('upMsg'), ''); };
+function picked() { const f = $('file').files[0]; $('goSend').disabled = !f; $('share').classList.add('hide'); say($('upMsg'), ''); $('dropTitle').textContent = f ? f.name : 'Drop a file here or click to choose'; $('dropSub').textContent = f ? mb(f.size) : 'Up to 2 GB per file'; }
+$('file').onchange = picked;
+for (const ev of ['dragenter', 'dragover']) $('drop').addEventListener(ev, (e) => { e.preventDefault(); $('drop').classList.add('over'); });
+for (const ev of ['dragleave', 'drop']) $('drop').addEventListener(ev, (e) => { e.preventDefault(); $('drop').classList.remove('over'); });
+$('drop').addEventListener('drop', (e) => { if (e.dataTransfer.files[0]) { $('file').files = e.dataTransfer.files; picked(); } });
 $('goSend').onclick = async () => {
   const f = $('file').files[0]; if (!f) return; $('goSend').disabled = true; $('upBar').classList.remove('hide'); $('share').classList.add('hide');
   const rk = 'bsUp:' + f.name + ':' + f.size + ':' + f.lastModified; let resume = null; try { resume = JSON.parse(localStorage[rk] ?? 'null'); } catch { /* ignore */ }
