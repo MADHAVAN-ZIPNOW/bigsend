@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.7.1",
-  "apkUrl": "https://bigsend-download.onrender.com/BigSend-8.apk",
-  "sha256": "6cfecc6ac5912988741810e3167692167ded9f055cc2df0035165da665cec57b",
-  "notes": "Shows the error on screen if the app closes unexpectedly."
+  "versionCode": 9,
+  "versionName": "0.7.2",
+  "apkUrl": "https://bigsend-download.onrender.com/BigSend-9.apk",
+  "sha256": "490a53600925bb1f454d63cfd20d21475999e785c659d8dd001346cf63d84808",
+  "notes": "Fixes the app closing on start after an update."
 }

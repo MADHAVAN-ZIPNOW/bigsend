@@ -23,9 +23,21 @@ abstract class AppDatabase : RoomDatabase() {
     companion object {
         @Volatile private var instance: AppDatabase? = null
         fun get(context: Context): AppDatabase = instance ?: synchronized(this) {
-            instance ?: Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "bigsend.db")
-                .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
-                .build().also { instance = it }
+            instance ?: open(context.applicationContext).also { instance = it }
+        }
+
+        private fun build(app: Context) = Room.databaseBuilder(app, AppDatabase::class.java, "bigsend.db")
+            .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
+            .fallbackToDestructiveMigration(true)
+            .build()
+
+        /** Opens the database now. If an older copy can't be upgraded (or is damaged) the transfer history is reset instead of the app crashing on start. */
+        private fun open(app: Context): AppDatabase {
+            val first = build(app)
+            return try { first.openHelper.writableDatabase; first } catch (e: Exception) {
+                runCatching { first.close() }
+                app.deleteDatabase("bigsend.db"); build(app)
+            }
         }
 
         /** Phase 5C: progress of the verifying / restoring phase. */
