@@ -47,3 +47,6 @@ fetch('version.json', { cache: 'no-store' }).then((r) => r.json()).then((j) => {
 let deferred; addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; $('install').classList.remove('hide'); });
 $('install').onclick = async () => { if (deferred) { deferred.prompt(); deferred = null; $('install').classList.add('hide'); } };
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+// Any "Send a file" button: go to the Send box and open the file picker.
+for (const a of document.querySelectorAll('.sendnow')) a.addEventListener('click', (e) => { e.preventDefault(); show('send'); scrollTo({ top: 0, behavior: 'smooth' }); setTimeout(() => $('file').click(), 250); });
