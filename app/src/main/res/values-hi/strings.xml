@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BigSend</string>
+
+    <string name="nav_send">भेजें</string>
+    <string name="nav_receive">पाएं</string>
+    <string name="nav_progress">प्रगति</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_settings">सेटिंग</string>
+
+    <string name="common_cancel">रद्द करें</string>
+    <string name="common_disconnect">कनेक्शन तोड़ें</string>
+    <string name="common_clear">हटाएं</string>
+    <string name="common_share_report">रिपोर्ट भेजें</string>
+    <string name="common_checking">जांच हो रही है…</string>
+    <string name="common_hide">छिपाएं</string>
+    <string name="common_check_code">मिलान कोड:</string>
+    <string name="common_check_code_value">मिलान कोड: %1$s</string>
+    <string name="common_two_parts">%1$s · %2$s</string>
+    <string name="common_name_note">%1$s: %2$s</string>
+
+    <string name="status_queued">कतार में इंतज़ार</string>
+    <string name="status_scheduled">बाद के लिए तय</string>
+    <string name="status_connecting">जुड़ रहा है</string>
+    <string name="status_waiting_approval">भेजने वाले की मंज़ूरी का इंतज़ार</string>
+    <string name="status_transferring">भेजा जा रहा है</string>
+    <string name="status_waiting_signal">कनेक्शन का इंतज़ार</string>
+    <string name="status_retrying">फिर कोशिश हो रही है</string>
+    <string name="status_paused">रुका हुआ</string>
+    <string name="status_verifying">फ़ाइल की जांच हो रही है</string>
+    <string name="status_completed">पूरा हुआ</string>
+    <string name="status_failed">नहीं हो सका</string>
+    <string name="status_cancelled">रोक दिया गया</string>
+    <string name="status_received">मिल गई, जांच हो रही है</string>
+    <string name="status_restoring">फ़ोटो वापस बन रही है</string>
+    <string name="status_delivered">सब कुछ भेज दिया गया, दूसरा फ़ोन जांच रहा है</string>
+    <string name="status_with_percent">%1$s %2$d%%</string>
+    <string name="progress_description">%1$s, %2$d प्रतिशत</string>
+
+    <string name="update_title">नया वर्शन उपलब्ध है</string>
+    <string name="update_ready">BigSend %1$s तैयार है (आपके पास %2$s है)।</string>
+    <string name="update_downloading">डाउनलोड हो रहा है…</string>
+    <string name="update_downloading_description">अपडेट डाउनलोड हो रहा है, %1$d प्रतिशत</string>
+    <string name="update_kept">आपकी फ़ाइलें और सेटिंग वैसी ही रहेंगी।</string>
+    <string name="update_try_again">फिर कोशिश करें</string>
+    <string name="update_now">अभी अपडेट करें</string>
+    <string name="update_later">बाद में</string>
+
+    <string name="send_intro">जो फ़ाइलें भेजनी हैं, उन्हें चुनें। वे सीधे दूसरे फ़ोन पर जाती हैं, बिना इंटरनेट और बिना किसी सर्वर के। कनेक्शन टूट जाए तो भेजना वहीं से आगे बढ़ता है जहां रुका था।</string>
+    <string name="send_choose_files">फ़ाइलें चुनें</string>
+    <string name="send_in_queue">कतार में: %1$s</string>
+    <string name="preflight_title">भेजने से पहले</string>
+    <string name="preflight_connection">कनेक्शन: %1$s</string>
+    <string name="preflight_connection_metered">कनेक्शन: %1$s (मोबाइल डेटा खर्च हो सकता है)</string>
+    <string name="preflight_speed_measured">पिछली बार की गति: %1$s MB/s</string>
+    <string name="preflight_speed_typical">आम तौर पर गति: %1$s MB/s</string>
+    <string name="preflight_choose">साइज़, समय और डेटा का अंदाज़ा देखने के लिए फ़ाइलें चुनें।</string>
+    <string name="preflight_original">असली साइज़: %1$s</string>
+    <string name="preflight_send_saved">लगभग %1$s भेजा जाएगा (लगभग %2$s की बचत)</string>
+    <string name="preflight_send_same">लगभग %1$s भेजा जाएगा (कोई बचत नहीं)</string>
+    <string name="preflight_time">लगने वाला समय: लगभग %1$s, %2$s MB/s पर</string>
+    <string name="preflight_data">मोबाइल डेटा: लगभग %1$s</string>
+    <string name="preflight_data_none">मोबाइल डेटा: नहीं (आप मोबाइल डेटा पर नहीं हैं)</string>
+    <string name="preflight_note">भेजना शुरू होने तक ये सिर्फ़ अंदाज़े हैं। गति धीमे फ़ोन पर निर्भर करती है। फ़ाइलें हमेशा बिल्कुल असली जैसी पहुंचती हैं।</string>
+    <string name="duration_under_second">एक सेकंड से कम</string>
+    <string name="duration_seconds">%1$d सेकंड</string>
+    <string name="duration_minutes">%1$d मिनट</string>
+    <string name="duration_hours">%1$s घंटे</string>
+
+    <string name="receive_intro">भेजने वाले के फ़ोन पर दिखा QR कोड स्कैन करें, या वहां दिखा कोड लिखें।</string>
+
+    <string name="progress_empty">कुछ भी इंतज़ार में नहीं है।</string>
+    <string name="progress_detail">%1$s · %3$s में से %2$s</string>
+    <string name="progress_send_first">इसे पहले भेजें</string>
+    <string name="history_empty">अभी कोई पूरा हुआ ट्रांसफ़र नहीं है।</string>
+    <string name="history_clear">इतिहास हटाएं</string>
+    <string name="history_retry">फिर कोशिश करें (जहां रुका वहीं से आगे, शुरू से नहीं)</string>
+
+    <string name="settings_auto_update">ऐप खुलने पर अपडेट देखें</string>
+    <string name="settings_check_updates">अपडेट देखें</string>
+    <string name="settings_version">वर्शन %1$s</string>
+    <string name="settings_wifi_only">सिर्फ़ Wi-Fi पर भेजें</string>
+    <string name="settings_data_saver">मोबाइल डेटा बचाएं</string>
+    <string name="settings_ask_mobile">मोबाइल डेटा इस्तेमाल करने से पहले पूछें</string>
+    <string name="settings_low_end">धीमे या पुराने फ़ोन के लिए मोड</string>
+    <string name="settings_multipath">Wi-Fi और मोबाइल डेटा साथ में इस्तेमाल करें</string>
+    <string name="settings_compression">जहां सुरक्षित हो वहां फ़ाइलें छोटी करें (टेक्स्ट और कुछ फ़ोटो)। वीडियो, ज़िप फ़ाइलें और छोटी फ़ोटो जैसी हैं वैसी भेजी जाती हैं।</string>
+    <string name="settings_parts_auto">शुरू में एक साथ भेजे जाने वाले हिस्से: अपने आप</string>
+    <string name="settings_parts_value">शुरू में एक साथ भेजे जाने वाले हिस्से: %1$d</string>
+    <string name="settings_deep_check">सेव करने के बाद अतिरिक्त जांच (सेव की गई फ़ाइल को पीछे दोबारा पढ़ता है; धीमा; शुरू में बंद)</string>
+    <string name="settings_adaptive">एक साथ भेजे जाने वाले हिस्सों की संख्या अपने आप बदलें</string>
+    <string name="settings_lossy_video">वीडियो कुछ गुणवत्ता घटाकर छोटे करें (बंद = वीडियो जैसे हैं वैसे भेजे जाते हैं)</string>
+    <string name="settings_code_expiry">कोड इतने समय तक चलेगा: %1$d मिनट</string>
+    <string name="settings_data_used">इस्तेमाल हुआ डेटा: Wi-Fi %1$s · मोबाइल %2$s</string>
+    <string name="selftest_title">जांच और गति की रिपोर्ट</string>
+    <string name="selftest_body">इस फ़ोन पर जांचता है कि फ़ाइल छोटी करने के बाद बिल्कुल वही फ़ाइल वापस मिलती है। गति की जांच भेजें स्क्रीन पर तब होती है जब दो फ़ोन जुड़े हों। रिपोर्ट इसी फ़ोन में रहती हैं। टेक्स्ट फ़ाइल साझा करनी है या नहीं, यह आप तय करते हैं।</string>
+    <string name="selftest_run">जांच चलाएं</string>
+
+    <string name="perm_allow">अनुमति दें</string>
+    <string name="perm_blocked_hint">अगर कुछ नहीं दिखता, तो अनुमति बंद है। आप इसे सेटिंग में चालू कर सकते हैं।</string>
+    <string name="perm_open_settings">ऐप की सेटिंग खोलें</string>
+    <string name="perm_nearby_title">पास के Wi-Fi की अनुमति दें</string>
+    <string name="perm_camera_nearby_title">कैमरा और पास के Wi-Fi की अनुमति दें</string>
+    <string name="perm_nearby_why_new">दूसरे फ़ोन से सीधे Wi-Fi पर जुड़ने के लिए BigSend को \"पास के डिवाइस\" की अनुमति चाहिए। इससे आप कहां हैं, यह पता नहीं किया जाता।</string>
+    <string name="perm_nearby_why_old">Android 12 और उससे पुराने फ़ोन में सीधे Wi-Fi के लिए लोकेशन की अनुमति मांगी जाती है। BigSend आपकी जगह कभी नहीं पढ़ता और न सेव करता है।</string>
+    <string name="perm_camera_why">कैमरा सिर्फ़ QR कोड पढ़ता है। कुछ भी रिकॉर्ड या भेजा नहीं जाता। %1$s</string>
+
+    <string name="host_title">पास के फ़ोन पर भेजें (बिना इंटरनेट)</string>
+    <string name="host_show_code">कोड और QR दिखाएं</string>
+    <string name="host_qr_description">दूसरे फ़ोन से स्कैन करने के लिए QR कोड</string>
+    <string name="host_route_direct">कनेक्शन का तरीका: Wi-Fi Direct</string>
+    <string name="host_route_hotspot">कनेक्शन का तरीका: हॉटस्पॉट</string>
+    <string name="host_route_lan">कनेक्शन का तरीका: वही Wi-Fi नेटवर्क</string>
+    <string name="host_wifi_info">Wi-Fi: %1$s · पासवर्ड: %2$s</string>
+    <string name="host_address">पता (अगर पूछा जाए): %1$s:%2$s</string>
+    <plurals name="host_send_files">
+        <item quantity="one">%1$d फ़ाइल भेजें (निजी रहेगी)</item>
+        <item quantity="other">%1$d फ़ाइलें भेजें (निजी रहेंगी)</item>
+    </plurals>
+    <string name="host_send_choose_first">भेजें (पहले फ़ाइल चुनें)</string>
+    <string name="host_still_checking">आपकी फ़ाइल अभी तैयार हो रही है। फ़ाइल तैयार होते ही यह बटन चालू हो जाएगा।</string>
+    <string name="host_choose_hint">इस स्क्रीन के ऊपर \"फ़ाइलें चुनें\" दबाएं। आप यह अभी, जुड़े हुए भी कर सकते हैं।</string>
+    <string name="metered_title">मोबाइल डेटा इस्तेमाल करें?</string>
+    <string name="metered_send_anyway">फिर भी भेजें</string>
+    <string name="common_not_now">अभी नहीं</string>
+    <string name="approve_title">इस फ़ोन को मंज़ूरी दें?</string>
+    <string name="approve_warning">मंज़ूरी तभी दें जब दूसरे फ़ोन पर बिल्कुल यही नंबर दिख रहा हो। नंबर अलग हों तो कोई सुन रहा हो सकता है। \"मना करें\" दबाएं।</string>
+    <string name="approve_yes">नंबर मिलते हैं, मंज़ूर करें</string>
+    <string name="approve_deny">मना करें</string>
+
+    <string name="join_connected">जुड़ गया और जांच हो गई।</string>
+    <string name="join_check_matches">मिलान कोड: %1$s (यह भेजने वाले की स्क्रीन से मिलना चाहिए)</string>
+    <string name="join_saved">फ़ाइलें रास्ते में निजी रहती हैं और इस ऐप के Downloads फ़ोल्डर में सेव होती हैं।</string>
+    <string name="join_sender_compares">भेजने वाला इस नंबर को अपने नंबर से मिलाएगा।</string>
+    <string name="join_connecting_description">जुड़ रहा है</string>
+    <string name="join_close_camera">कैमरा बंद करें</string>
+    <string name="join_scan">QR स्कैन करें</string>
+    <string name="join_scanner_description">QR कोड स्कैन करने के लिए कैमरा व्यू</string>
+    <string name="join_type_code">या कोड लिखें</string>
+    <string name="join_address">भेजने वाले का पता (सिर्फ़ अगर पूछा जाए)</string>
+    <string name="join_hint">कोड लिखना तब काम करता है जब दोनों फ़ोन एक ही Wi-Fi पर हों, या आप खुद भेजने वाले के Wi-Fi से जुड़े हों।</string>
+    <string name="join_button">जुड़ें</string>
+
+    <string name="speed_running">गति की जांच चल रही है…</string>
+    <string name="speed_start">गति की जांच (64 MB की टेस्ट फ़ाइल दो बार भेजती है, फिर कनेक्शन तोड़ देती है)</string>
+
+    <string name="ob_skip">छोड़ें</string>
+    <string name="ob_next">आगे</string>
+    <string name="ob_back">पीछे</string>
+    <string name="ob_finish">BigSend इस्तेमाल करना शुरू करें</string>
+    <string name="ob_page_of">पन्ना %1$d / %2$d</string>
+    <string name="ob1_title">बड़ी फ़ाइलें भेजें। असली क्वालिटी वैसी ही रखें।</string>
+    <string name="ob1_body">BigSend आपकी फ़ोटो, वीडियो और फ़ाइलें सीधे दूसरे फ़ोन पर भेजता है। वे बिल्कुल वैसी ही पहुंचती हैं जैसी थीं, और कुछ भी इंटरनेट से नहीं जाता।</string>
+    <string name="ob2_title">कैसे भेजें</string>
+    <string name="ob2_step1">जो फ़ाइलें भेजनी हैं उन्हें चुनें।</string>
+    <string name="ob2_step2">अपने फ़ोन पर कोड या QR दिखाएं।</string>
+    <string name="ob2_step3">दूसरे फ़ोन पर QR स्कैन करें या कोड लिखें।</string>
+    <string name="ob_step_number">चरण %1$d: %2$s</string>
+    <string name="ob3_title">जो BigSend को चाहिए, उसकी अनुमति दें</string>
+    <string name="ob3_intro">BigSend सिर्फ़ वही मांगता है जो ज़रूरी है। आप इसे छोड़ सकते हैं और बाद में अनुमति दे सकते हैं।</string>
+    <string name="ob_nearby_title">पास के डिवाइस</string>
+    <string name="ob_nearby_why">आपका फ़ोन सीधे Wi-Fi पर दूसरे फ़ोन से जुड़ पाता है। इससे आप कहां हैं, यह पता नहीं किया जाता।</string>
+    <string name="ob_location_title">लोकेशन (सिर्फ़ Wi-Fi के लिए)</string>
+    <string name="ob_location_why">Android 12 और पुराने फ़ोन को सीधा Wi-Fi जोड़ने के लिए यह चाहिए। BigSend इससे आपकी जगह कभी नहीं ढूंढता और न सेव करता है।</string>
+    <string name="ob_camera_title">कैमरा</string>
+    <string name="ob_camera_why">सिर्फ़ दूसरे फ़ोन का QR कोड स्कैन करने के लिए। कुछ भी रिकॉर्ड नहीं होता।</string>
+    <string name="ob_notif_title">सूचनाएं</string>
+    <string name="ob_notif_why">ऐप बंद होने पर भी प्रगति दिखाने के लिए।</string>
+    <string name="ob_allow">अनुमति दें</string>
+    <string name="ob_not_now">अभी नहीं</string>
+    <string name="ob_granted">अनुमति मिल गई</string>
+    <string name="ob_skipped">छोड़ दिया। आप बाद में अनुमति दे सकते हैं।</string>
+    <string name="ob_denied_nearby">इसके बिना आप दूसरे फ़ोन से नहीं जुड़ पाएंगे।</string>
+    <string name="ob_denied_camera">इसके बिना आप QR कोड स्कैन नहीं कर पाएंगे। कोड लिखकर जुड़ सकते हैं।</string>
+    <string name="ob_denied_notif">इसके बिना ऐप बंद होने पर आपको प्रगति नहीं दिखेगी।</string>
+    <string name="ob_blocked">इसे हमेशा के लिए बंद कर दिया गया है। चालू करने के लिए सेटिंग खोलें।</string>
+    <string name="ob_open_settings">सेटिंग खोलें</string>
+    <string name="send_choose_folder">फ़ोल्डर भेजें</string>
+    <string name="settings_save_title">मिली फ़ाइलें यहाँ सेव करें</string>
+    <string name="save_downloads">डाउनलोड</string>
+    <string name="save_gallery">गैलरी (फ़ोटो और वीडियो)</string>
+    <string name="save_folder">मेरा चुना हुआ फ़ोल्डर</string>
+    <string name="save_app">BigSend का अपना फ़ोल्डर</string>
+    <string name="save_pick_folder">फ़ोल्डर चुनें…</string>
+    <string name="save_folder_chosen">फ़ोल्डर चुना गया</string>
+</resources>

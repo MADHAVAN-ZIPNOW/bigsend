@@ -1,0 +1,9 @@
+{
+  "name": "bigsend-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BigSend free-tier helper: introduces two devices (signalling) and stores end-to-end encrypted parts for store-and-forward. Never sees keys or file contents. No accounts, no analytics.",
+  "type": "module",
+  "scripts": { "start": "node src/main.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "Free-tier ceilings. Re-check the provider's pricing page on the day you deploy; set these BELOW the real free limits so a free tier can never become a bill.",
+  "storage": { "totalBytesCeiling": 8589934592, "perDeviceBytes": 5368709120, "maxFileBytes": 2147483648, "maxPartBytes": 33554432, "maxPartsPerFile": 128, "maxUploadsInProgress": 3, "expiryHours": 48 },
+  "signalling": { "perIpPerHour": 20, "perCodeMaxMessages": 40, "maxBodyBytes": 4096, "codeLifetimeMinutes": 10, "maxCodes": 5000 },
+  "relay": { "perDeviceBytesPerDay": 2147483648, "credentialTtlSeconds": 3600, "credentialsPerDevicePerDay": 6, "totalBytesPerDayCeiling": 21474836480 },
+  "alerts": { "warnAt": 0.7, "refuseAt": 0.9 }
+}

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BigSend</string>
+
+    <string name="nav_send">அனுப்பு</string>
+    <string name="nav_receive">பெறு</string>
+    <string name="nav_progress">நிலை</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+
+    <string name="common_cancel">ரத்து செய்</string>
+    <string name="common_disconnect">இணைப்பை துண்டி</string>
+    <string name="common_clear">அழி</string>
+    <string name="common_share_report">அறிக்கையை பகிர்</string>
+    <string name="common_checking">சரிபார்க்கிறது…</string>
+    <string name="common_hide">மறை</string>
+    <string name="common_check_code">சரிபார்ப்பு எண்:</string>
+    <string name="common_check_code_value">சரிபார்ப்பு எண்: %1$s</string>
+    <string name="common_two_parts">%1$s · %2$s</string>
+    <string name="common_name_note">%1$s: %2$s</string>
+
+    <string name="status_queued">வரிசையில் காத்திருக்கிறது</string>
+    <string name="status_scheduled">பிறகு அனுப்ப திட்டமிடப்பட்டது</string>
+    <string name="status_connecting">இணைகிறது</string>
+    <string name="status_waiting_approval">அனுப்புபவரின் ஒப்புதலுக்காக காத்திருக்கிறது</string>
+    <string name="status_transferring">அனுப்புகிறது</string>
+    <string name="status_waiting_signal">இணைப்புக்காக காத்திருக்கிறது</string>
+    <string name="status_retrying">மீண்டும் முயல்கிறது</string>
+    <string name="status_paused">நிறுத்தப்பட்டது</string>
+    <string name="status_verifying">கோப்பை சரிபார்க்கிறது</string>
+    <string name="status_completed">முடிந்தது</string>
+    <string name="status_failed">தோல்வியடைந்தது</string>
+    <string name="status_cancelled">நிறுத்தப்பட்டது</string>
+    <string name="status_received">கிடைத்தது, சரிபார்க்கிறது</string>
+    <string name="status_restoring">படத்தை மீட்டெடுக்கிறது</string>
+    <string name="status_delivered">எல்லாம் அனுப்பப்பட்டது, மற்ற போன் சரிபார்க்கிறது</string>
+    <string name="status_with_percent">%1$s %2$d%%</string>
+    <string name="progress_description">%1$s, %2$d சதவீதம்</string>
+
+    <string name="update_title">புதிய பதிப்பு உள்ளது</string>
+    <string name="update_ready">BigSend %1$s தயாராக உள்ளது (உங்களிடம் %2$s உள்ளது).</string>
+    <string name="update_downloading">பதிவிறக்குகிறது…</string>
+    <string name="update_downloading_description">புதுப்பிப்பை பதிவிறக்குகிறது, %1$d சதவீதம்</string>
+    <string name="update_kept">உங்கள் கோப்புகளும் அமைப்புகளும் அப்படியே இருக்கும்.</string>
+    <string name="update_try_again">மீண்டும் முயற்சி செய்</string>
+    <string name="update_now">இப்போது புதுப்பி</string>
+    <string name="update_later">பிறகு</string>
+
+    <string name="send_intro">அனுப்ப வேண்டிய கோப்புகளைத் தேர்ந்தெடுங்கள். அவை இணையம் இல்லாமல், சர்வர் இல்லாமல், நேரடியாக மற்ற போனுக்குச் செல்லும். இணைப்பு துண்டித்தால், நின்ற இடத்திலிருந்தே மீண்டும் அனுப்பும்.</string>
+    <string name="send_choose_files">கோப்புகளைத் தேர்ந்தெடு</string>
+    <string name="send_in_queue">வரிசையில்: %1$s</string>
+    <string name="preflight_title">அனுப்புவதற்கு முன்</string>
+    <string name="preflight_connection">இணைப்பு: %1$s</string>
+    <string name="preflight_connection_metered">இணைப்பு: %1$s (மொபைல் டேட்டா செலவாகலாம்)</string>
+    <string name="preflight_speed_measured">கடந்த முறை வேகம்: %1$s MB/s</string>
+    <string name="preflight_speed_typical">வழக்கமான வேகம்: %1$s MB/s</string>
+    <string name="preflight_choose">அளவு, நேரம், டேட்டா மதிப்பீட்டைக் காண கோப்புகளைத் தேர்ந்தெடுங்கள்.</string>
+    <string name="preflight_original">அசல் அளவு: %1$s</string>
+    <string name="preflight_send_saved">சுமார் %1$s அனுப்பப்படும் (சுமார் %2$s மிச்சம்)</string>
+    <string name="preflight_send_same">சுமார் %1$s அனுப்பப்படும் (மிச்சம் இல்லை)</string>
+    <string name="preflight_time">தேவைப்படும் நேரம்: சுமார் %1$s, %2$s MB/s வேகத்தில்</string>
+    <string name="preflight_data">மொபைல் டேட்டா: சுமார் %1$s</string>
+    <string name="preflight_data_none">மொபைல் டேட்டா: இல்லை (நீங்கள் மொபைல் டேட்டாவில் இல்லை)</string>
+    <string name="preflight_note">அனுப்பத் தொடங்கும் வரை இவை மதிப்பீடுகள் மட்டுமே. வேகம் மெதுவான போனைப் பொறுத்தது. கோப்புகள் எப்போதும் அசல் போலவே சென்றடையும்.</string>
+    <string name="duration_under_second">ஒரு வினாடிக்குள்</string>
+    <string name="duration_seconds">%1$d வினாடிகள்</string>
+    <string name="duration_minutes">%1$d நிமிடம்</string>
+    <string name="duration_hours">%1$s மணி நேரம்</string>
+
+    <string name="receive_intro">அனுப்புபவரின் போனில் உள்ள QR குறியீட்டை ஸ்கேன் செய்யுங்கள், அல்லது அங்கு தெரியும் எண்ணை உள்ளிடுங்கள்.</string>
+
+    <string name="progress_empty">எதுவும் காத்திருக்கவில்லை.</string>
+    <string name="progress_detail">%1$s · %3$s இல் %2$s</string>
+    <string name="progress_send_first">இதை முதலில் அனுப்பு</string>
+    <string name="history_empty">முடிந்த பரிமாற்றங்கள் இன்னும் இல்லை.</string>
+    <string name="history_clear">வரலாற்றை அழி</string>
+    <string name="history_retry">மீண்டும் முயற்சி செய் (நின்ற இடத்திலிருந்து தொடரும், முதலில் இருந்து அல்ல)</string>
+
+    <string name="settings_auto_update">ஆப் திறக்கும்போது புதுப்பிப்புகளைப் பார்</string>
+    <string name="settings_check_updates">புதுப்பிப்புகளைப் பார்</string>
+    <string name="settings_version">பதிப்பு %1$s</string>
+    <string name="settings_wifi_only">Wi-Fi இல் மட்டும் அனுப்பு</string>
+    <string name="settings_data_saver">மொபைல் டேட்டாவைச் சேமி</string>
+    <string name="settings_ask_mobile">மொபைல் டேட்டா பயன்படுத்தும் முன் கேள்</string>
+    <string name="settings_low_end">மெதுவான அல்லது பழைய போன்களுக்கான முறை</string>
+    <string name="settings_multipath">Wi-Fi மற்றும் மொபைல் டேட்டாவை சேர்த்துப் பயன்படுத்து</string>
+    <string name="settings_compression">பாதுகாப்பாக இருக்கும்போது கோப்புகளைச் சிறியதாக்கு (எழுத்து கோப்புகள் மற்றும் சில படங்கள்). வீடியோ, zip கோப்புகள், சிறிய படங்கள் அப்படியே அனுப்பப்படும்.</string>
+    <string name="settings_parts_auto">தொடக்கத்தில் ஒரே நேரத்தில் அனுப்பும் பகுதிகள்: தானாக</string>
+    <string name="settings_parts_value">தொடக்கத்தில் ஒரே நேரத்தில் அனுப்பும் பகுதிகள்: %1$d</string>
+    <string name="settings_deep_check">சேமித்த பிறகு கூடுதல் சரிபார்ப்பு (சேமித்த கோப்பை பின்னணியில் மீண்டும் படிக்கும்; மெதுவாகும்; தொடக்கத்தில் அணைந்திருக்கும்)</string>
+    <string name="settings_adaptive">ஒரே நேரத்தில் அனுப்பும் பகுதிகளின் எண்ணிக்கையை தானாக மாற்று</string>
+    <string name="settings_lossy_video">தரம் சிறிது குறைத்து வீடியோக்களைச் சிறியதாக்கு (அணைத்தால் = வீடியோ அப்படியே அனுப்பப்படும்)</string>
+    <string name="settings_code_expiry">எண் செயல்படும் நேரம்: %1$d நிமிடம்</string>
+    <string name="settings_data_used">பயன்படுத்திய டேட்டா: Wi-Fi %1$s · மொபைல் %2$s</string>
+    <string name="selftest_title">சரிபார்ப்பு மற்றும் வேக அறிக்கை</string>
+    <string name="selftest_body">கோப்புகளைச் சிறியதாக்கிய பிறகும் அதே கோப்பு திரும்பக் கிடைக்கிறதா என்று இந்த போனில் சரிபார்க்கும். இரண்டு போன்கள் இணைந்த பிறகு வேகச் சோதனை அனுப்பு திரையில் இருக்கும். அறிக்கைகள் இந்த போனிலேயே இருக்கும். உரை கோப்பைப் பகிர்வதா வேண்டாமா என்பதை நீங்களே முடிவு செய்யுங்கள்.</string>
+    <string name="selftest_run">சரிபார்ப்பை இயக்கு</string>
+
+    <string name="perm_allow">அனுமதி</string>
+    <string name="perm_blocked_hint">எதுவும் தோன்றவில்லை என்றால், அனுமதி தடுக்கப்பட்டுள்ளது. அமைப்புகளில் அதை இயக்கலாம்.</string>
+    <string name="perm_open_settings">ஆப் அமைப்புகளைத் திற</string>
+    <string name="perm_nearby_title">அருகிலுள்ள Wi-Fi க்கு அனுமதி</string>
+    <string name="perm_camera_nearby_title">கேமரா மற்றும் அருகிலுள்ள Wi-Fi க்கு அனுமதி</string>
+    <string name="perm_nearby_why_new">மற்ற போனுடன் Wi-Fi மூலம் நேரடியாக இணைய BigSend க்கு \"அருகிலுள்ள சாதனங்கள்\" அனுமதி தேவை. நீங்கள் எங்கே இருக்கிறீர்கள் என்று கண்டறிய இது பயன்படுத்தப்படாது.</string>
+    <string name="perm_nearby_why_old">Android 12 மற்றும் அதற்கு முந்தைய போன்கள் நேரடி Wi-Fi க்கு இருப்பிட அனுமதியைக் கேட்கும். BigSend உங்கள் இருப்பிடத்தை ஒருபோதும் படிக்காது, சேமிக்காது.</string>
+    <string name="perm_camera_why">கேமரா QR குறியீட்டை மட்டுமே படிக்கும். எதுவும் பதிவு செய்யப்படாது, அனுப்பப்படாது. %1$s</string>
+
+    <string name="host_title">அருகிலுள்ள போனுக்கு அனுப்பு (இணையம் இல்லாமல்)</string>
+    <string name="host_show_code">எண் மற்றும் QR காட்டு</string>
+    <string name="host_qr_description">மற்ற போன் ஸ்கேன் செய்ய QR குறியீடு</string>
+    <string name="host_route_direct">இணைப்பு வகை: Wi-Fi Direct</string>
+    <string name="host_route_hotspot">இணைப்பு வகை: ஹாட்ஸ்பாட்</string>
+    <string name="host_route_lan">இணைப்பு வகை: அதே Wi-Fi நெட்வொர்க்</string>
+    <string name="host_wifi_info">Wi-Fi: %1$s · கடவுச்சொல்: %2$s</string>
+    <string name="host_address">முகவரி (கேட்டால்): %1$s:%2$s</string>
+    <plurals name="host_send_files">
+        <item quantity="one">%1$d கோப்பை அனுப்பு (தனிப்பட்டதாக இருக்கும்)</item>
+        <item quantity="other">%1$d கோப்புகளை அனுப்பு (தனிப்பட்டதாக இருக்கும்)</item>
+    </plurals>
+    <string name="host_send_choose_first">அனுப்பு (முதலில் கோப்பைத் தேர்ந்தெடுங்கள்)</string>
+    <string name="host_still_checking">உங்கள் கோப்பு இன்னும் தயாராகிறது. கோப்பு தயாரானதும் இந்த பொத்தான் இயங்கும்.</string>
+    <string name="host_choose_hint">இந்த திரையின் மேலே உள்ள \"கோப்புகளைத் தேர்ந்தெடு\" என்பதைத் தொடுங்கள். இணைந்திருக்கும்போதே இதை இப்போது செய்யலாம்.</string>
+    <string name="metered_title">மொபைல் டேட்டாவைப் பயன்படுத்தவா?</string>
+    <string name="metered_send_anyway">இருந்தாலும் அனுப்பு</string>
+    <string name="common_not_now">இப்போது வேண்டாம்</string>
+    <string name="approve_title">இந்த போனை ஏற்கவா?</string>
+    <string name="approve_warning">மற்ற போனில் சரியாக இதே எண் தெரிந்தால் மட்டும் ஏற்கவும். எண்கள் வேறுபட்டால், யாராவது ஒட்டுக்கேட்கலாம். \"மறு\" என்பதைத் தொடுங்கள்.</string>
+    <string name="approve_yes">எண்கள் ஒன்றாக உள்ளன, ஏற்கிறேன்</string>
+    <string name="approve_deny">மறு</string>
+
+    <string name="join_connected">இணைந்தது, சரிபார்க்கப்பட்டது.</string>
+    <string name="join_check_matches">சரிபார்ப்பு எண்: %1$s (இது அனுப்புபவரின் திரையில் உள்ளதுடன் ஒத்திருக்க வேண்டும்)</string>
+    <string name="join_saved">கோப்புகள் வழியில் தனிப்பட்டதாக இருக்கும், இந்த ஆப்பின் Downloads கோப்புறையில் சேமிக்கப்படும்.</string>
+    <string name="join_sender_compares">அனுப்புபவர் இந்த எண்ணை தன் எண்ணுடன் ஒப்பிடுவார்.</string>
+    <string name="join_connecting_description">இணைகிறது</string>
+    <string name="join_close_camera">கேமராவை மூடு</string>
+    <string name="join_scan">QR ஸ்கேன் செய்</string>
+    <string name="join_scanner_description">QR குறியீட்டை ஸ்கேன் செய்யும் கேமரா காட்சி</string>
+    <string name="join_type_code">அல்லது எண்ணை உள்ளிடுங்கள்</string>
+    <string name="join_address">அனுப்புபவரின் முகவரி (கேட்டால் மட்டும்)</string>
+    <string name="join_hint">இரண்டு போன்களும் ஒரே Wi-Fi இல் இருந்தால், அல்லது நீங்களே அனுப்புபவரின் Wi-Fi இல் இணைந்திருந்தால் எண்ணை உள்ளிட்டால் வேலை செய்யும்.</string>
+    <string name="join_button">இணை</string>
+
+    <string name="speed_running">வேகச் சோதனை நடக்கிறது…</string>
+    <string name="speed_start">வேகச் சோதனை (64 MB சோதனை கோப்பை இரண்டு முறை அனுப்பி, பிறகு இணைப்பைத் துண்டிக்கும்)</string>
+
+    <string name="ob_skip">தவிர்</string>
+    <string name="ob_next">அடுத்து</string>
+    <string name="ob_back">பின்</string>
+    <string name="ob_finish">BigSend ஐப் பயன்படுத்தத் தொடங்கு</string>
+    <string name="ob_page_of">பக்கம் %1$d / %2$d</string>
+    <string name="ob1_title">பெரிய கோப்புகளை அனுப்புங்கள். அசல் தரம் அப்படியே இருக்கும்.</string>
+    <string name="ob1_body">BigSend உங்கள் படங்கள், வீடியோக்கள், கோப்புகளை நேரடியாக மற்ற போனுக்கு அனுப்பும். அவை இருந்தபடியே சென்றடையும், எதுவும் இணையம் வழியாகச் செல்லாது.</string>
+    <string name="ob2_title">எப்படி அனுப்புவது</string>
+    <string name="ob2_step1">அனுப்ப வேண்டிய கோப்புகளைத் தேர்ந்தெடுங்கள்.</string>
+    <string name="ob2_step2">உங்கள் போனில் எண் அல்லது QR ஐக் காட்டுங்கள்.</string>
+    <string name="ob2_step3">மற்ற போனில் QR ஐ ஸ்கேன் செய்யுங்கள் அல்லது எண்ணை உள்ளிடுங்கள்.</string>
+    <string name="ob_step_number">படி %1$d: %2$s</string>
+    <string name="ob3_title">BigSend க்குத் தேவையானவற்றை அனுமதியுங்கள்</string>
+    <string name="ob3_intro">BigSend தேவையானதை மட்டுமே கேட்கும். இதைத் தவிர்த்து, பிறகு அனுமதிக்கலாம்.</string>
+    <string name="ob_nearby_title">அருகிலுள்ள சாதனங்கள்</string>
+    <string name="ob_nearby_why">உங்கள் போன் மற்ற போனுடன் Wi-Fi மூலம் நேரடியாக இணைய உதவும். நீங்கள் எங்கே இருக்கிறீர்கள் என்று கண்டறிய இது பயன்படுத்தப்படாது.</string>
+    <string name="ob_location_title">இருப்பிடம் (Wi-Fi க்காக மட்டும்)</string>
+    <string name="ob_location_why">Android 12 மற்றும் முந்தைய போன்களுக்கு நேரடி Wi-Fi இணைப்பை உருவாக்க இது தேவை. BigSend இதைக் கொண்டு நீங்கள் இருக்கும் இடத்தை ஒருபோதும் தேடாது, சேமிக்காது.</string>
+    <string name="ob_camera_title">கேமரா</string>
+    <string name="ob_camera_why">மற்ற போனின் QR குறியீட்டை ஸ்கேன் செய்ய மட்டும். எதுவும் பதிவு செய்யப்படாது.</string>
+    <string name="ob_notif_title">அறிவிப்புகள்</string>
+    <string name="ob_notif_why">ஆப் மூடியிருக்கும்போதும் நிலையைக் காட்ட.</string>
+    <string name="ob_allow">அனுமதி</string>
+    <string name="ob_not_now">இப்போது வேண்டாம்</string>
+    <string name="ob_granted">அனுமதிக்கப்பட்டது</string>
+    <string name="ob_skipped">தவிர்க்கப்பட்டது. பிறகு அனுமதிக்கலாம்.</string>
+    <string name="ob_denied_nearby">இது இல்லாமல் மற்ற போனுடன் இணைய முடியாது.</string>
+    <string name="ob_denied_camera">இது இல்லாமல் QR குறியீட்டை ஸ்கேன் செய்ய முடியாது. எண்ணை உள்ளிட்டு இணையலாம்.</string>
+    <string name="ob_denied_notif">இது இல்லாமல் ஆப் மூடியிருக்கும்போது நிலை தெரியாது.</string>
+    <string name="ob_blocked">இது நிரந்தரமாக அணைக்கப்பட்டுள்ளது. அனுமதிக்க அமைப்புகளைத் திறக்கவும்.</string>
+    <string name="ob_open_settings">அமைப்புகளைத் திற</string>
+    <string name="send_choose_folder">கோப்புறையை அனுப்பு</string>
+    <string name="settings_save_title">பெற்ற கோப்புகளை சேமிக்கும் இடம்</string>
+    <string name="save_downloads">பதிவிறக்கங்கள்</string>
+    <string name="save_gallery">கேலரி (புகைப்படங்கள், வீடியோக்கள்)</string>
+    <string name="save_folder">நான் தேர்ந்தெடுக்கும் கோப்புறை</string>
+    <string name="save_app">BigSend-இன் சொந்த கோப்புறை</string>
+    <string name="save_pick_folder">கோப்புறையைத் தேர்ந்தெடுக்கவும்…</string>
+    <string name="save_folder_chosen">கோப்புறை தேர்ந்தெடுக்கப்பட்டது</string>
+</resources>

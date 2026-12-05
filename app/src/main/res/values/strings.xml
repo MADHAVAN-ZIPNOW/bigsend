@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BigSend</string>
+
+    <!-- Tabs -->
+    <string name="nav_send">Send</string>
+    <string name="nav_receive">Receive</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_disconnect">Disconnect</string>
+    <string name="common_clear">Clear</string>
+    <string name="common_share_report">Share report</string>
+    <string name="common_checking">Checking…</string>
+    <string name="common_hide">Hide</string>
+    <string name="common_check_code">Check code:</string>
+    <string name="common_check_code_value">Check code: %1$s</string>
+    <string name="common_two_parts">%1$s · %2$s</string>
+    <string name="common_name_note">%1$s: %2$s</string>
+
+    <!-- Transfer status -->
+    <string name="status_queued">Waiting in line</string>
+    <string name="status_scheduled">Planned for later</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_waiting_approval">Waiting for the sender to approve</string>
+    <string name="status_transferring">Sending</string>
+    <string name="status_waiting_signal">Waiting for a connection</string>
+    <string name="status_retrying">Trying again</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_verifying">Checking the file</string>
+    <string name="status_completed">Done</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Stopped</string>
+    <string name="status_received">Received, checking</string>
+    <string name="status_restoring">Restoring photo</string>
+    <string name="status_delivered">Everything is sent, the other phone is checking</string>
+    <string name="status_with_percent">%1$s %2$d%%</string>
+    <string name="progress_description">%1$s, %2$d percent</string>
+
+    <!-- Update dialog -->
+    <string name="update_title">New version available</string>
+    <string name="update_ready">BigSend %1$s is ready (you have %2$s).</string>
+    <string name="update_downloading">Downloading…</string>
+    <string name="update_downloading_description">Downloading the update, %1$d percent</string>
+    <string name="update_kept">Your files and settings are kept.</string>
+    <string name="update_try_again">Try again</string>
+    <string name="update_now">Update now</string>
+    <string name="update_later">Later</string>
+
+    <!-- Send screen -->
+    <string name="send_intro">Pick the files you want to send. They go straight to the other phone, with no internet and no server. If the connection drops, sending carries on where it stopped.</string>
+    <string name="send_choose_files">Choose files</string>
+    <string name="send_in_queue">In line: %1$s</string>
+    <string name="preflight_title">Before you send</string>
+    <string name="preflight_connection">Connection: %1$s</string>
+    <string name="preflight_connection_metered">Connection: %1$s (may use your mobile data)</string>
+    <string name="preflight_speed_measured">Speed measured last time: %1$s MB/s</string>
+    <string name="preflight_speed_typical">Usual speed: %1$s MB/s</string>
+    <string name="preflight_choose">Choose files to see the size, time and data use.</string>
+    <string name="preflight_original">Original size: %1$s</string>
+    <string name="preflight_send_saved">About %1$s will be sent (about %2$s saved)</string>
+    <string name="preflight_send_same">About %1$s will be sent (nothing saved)</string>
+    <string name="preflight_time">Time needed: about %1$s at %2$s MB/s</string>
+    <string name="preflight_data">Mobile data: about %1$s</string>
+    <string name="preflight_data_none">Mobile data: none (you are not on mobile data)</string>
+    <string name="preflight_note">These numbers are a guess until sending starts. The speed depends on the slower phone. Files always arrive exactly the same as the original.</string>
+    <string name="duration_under_second">under a second</string>
+    <string name="duration_seconds">%1$d seconds</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$s hours</string>
+
+    <!-- Receive screen -->
+    <string name="receive_intro">Scan the QR code on the sender\'s phone, or type the code shown there.</string>
+
+    <!-- Progress and history -->
+    <string name="progress_empty">Nothing is waiting.</string>
+    <string name="progress_detail">%1$s · %2$s of %3$s</string>
+    <string name="progress_send_first">Send this first</string>
+    <string name="history_empty">No finished transfers yet.</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_retry">Try again (carries on, never starts over)</string>
+
+    <!-- Settings -->
+    <string name="settings_auto_update">Check for updates when the app opens</string>
+    <string name="settings_check_updates">Check for updates</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_wifi_only">Send only on Wi-Fi</string>
+    <string name="settings_data_saver">Save mobile data</string>
+    <string name="settings_ask_mobile">Ask before using mobile data</string>
+    <string name="settings_low_end">Mode for slow or old phones</string>
+    <string name="settings_multipath">Use Wi-Fi and mobile data together</string>
+    <string name="settings_compression">Make files smaller when it is safe (text and some photos). Videos, zip files and small photos are sent as they are.</string>
+    <string name="settings_parts_auto">Parts sent at the same time at the start: automatic</string>
+    <string name="settings_parts_value">Parts sent at the same time at the start: %1$d</string>
+    <string name="settings_deep_check">Extra check after saving (reads the saved file again in the background; slower; off by default)</string>
+    <string name="settings_adaptive">Change the number of parts sent at once by itself</string>
+    <string name="settings_lossy_video">Make videos smaller with some loss of quality (off = videos are sent as they are)</string>
+    <string name="settings_code_expiry">Code works for: %1$d min</string>
+    <string name="settings_data_used">Data used: Wi-Fi %1$s · Mobile %2$s</string>
+    <string name="selftest_title">Check and speed report</string>
+    <string name="selftest_body">Checks on this phone that making files smaller gives back exactly the same file. The speed test is on the Send screen once two phones are connected. Reports stay on this phone. You choose whether to share the text file.</string>
+    <string name="selftest_run">Run check</string>
+
+    <!-- Permissions -->
+    <string name="perm_allow">Allow</string>
+    <string name="perm_blocked_hint">If nothing appears, the permission is blocked. You can turn it on in Settings.</string>
+    <string name="perm_open_settings">Open app settings</string>
+    <string name="perm_nearby_title">Allow nearby Wi-Fi</string>
+    <string name="perm_camera_nearby_title">Allow camera and nearby Wi-Fi</string>
+    <string name="perm_nearby_why_new">BigSend needs the \"Nearby devices\" permission to connect directly to the other phone over Wi-Fi. It is not used to find where you are.</string>
+    <string name="perm_nearby_why_old">Android 12 and older ask for the Location permission to use direct Wi-Fi. BigSend never reads or saves where you are.</string>
+    <string name="perm_camera_why">The camera only reads the QR code. Nothing is recorded or sent. %1$s</string>
+
+    <!-- Nearby: sender -->
+    <string name="host_title">Send to a phone nearby (no internet)</string>
+    <string name="host_show_code">Show code and QR</string>
+    <string name="host_qr_description">QR code for the other phone to scan</string>
+    <string name="host_route_direct">Connection type: Wi-Fi Direct</string>
+    <string name="host_route_hotspot">Connection type: hotspot</string>
+    <string name="host_route_lan">Connection type: same Wi-Fi network</string>
+    <string name="host_wifi_info">Wi-Fi: %1$s · password: %2$s</string>
+    <string name="host_address">Address (if asked): %1$s:%2$s</string>
+    <plurals name="host_send_files">
+        <item quantity="one">Send %1$d file (kept private)</item>
+        <item quantity="other">Send %1$d files (kept private)</item>
+    </plurals>
+    <string name="host_send_choose_first">Send (choose a file first)</string>
+    <string name="host_still_checking">Your file is still being prepared. This button turns on when the file is ready.</string>
+    <string name="host_choose_hint">Tap \"Choose files\" at the top of this screen. You can do it now, while connected.</string>
+    <string name="metered_title">Use mobile data?</string>
+    <string name="metered_send_anyway">Send anyway</string>
+    <string name="common_not_now">Not now</string>
+    <string name="approve_title">Approve this phone?</string>
+    <string name="approve_warning">Only approve if the other phone shows exactly the same number. If the numbers are different, someone may be listening. Tap Deny.</string>
+    <string name="approve_yes">Numbers match, approve</string>
+    <string name="approve_deny">Deny</string>
+
+    <!-- Nearby: receiver -->
+    <string name="join_connected">Connected and checked.</string>
+    <string name="join_check_matches">Check code: %1$s (it should match the sender\'s screen)</string>
+    <string name="join_saved">Files are kept private on the way and saved in the Downloads folder of this app.</string>
+    <string name="join_sender_compares">The sender will compare this number with theirs.</string>
+    <string name="join_connecting_description">Connecting</string>
+    <string name="join_close_camera">Close camera</string>
+    <string name="join_scan">Scan QR</string>
+    <string name="join_scanner_description">Camera view for scanning the QR code</string>
+    <string name="join_type_code">Or type the code</string>
+    <string name="join_address">Sender\'s address (only if asked)</string>
+    <string name="join_hint">Typing the code works when both phones are on the same Wi-Fi, or when you joined the sender\'s Wi-Fi yourself.</string>
+    <string name="join_button">Join</string>
+
+    <!-- Speed test -->
+    <string name="speed_running">Speed test running…</string>
+    <string name="speed_start">Speed test (sends a 64 MB test file twice, then disconnects)</string>
+
+    <!-- Onboarding -->
+    <string name="ob_skip">Skip</string>
+    <string name="ob_next">Next</string>
+    <string name="ob_back">Back</string>
+    <string name="ob_finish">Start using BigSend</string>
+    <string name="ob_page_of">Page %1$d of %2$d</string>
+    <string name="ob1_title">Send big files. Keep the original quality.</string>
+    <string name="ob1_body">BigSend sends your photos, videos and files straight to another phone. They arrive exactly as they were, and nothing goes through the internet.</string>
+    <string name="ob2_title">How to send</string>
+    <string name="ob2_step1">Pick the files you want to send.</string>
+    <string name="ob2_step2">Show the code or QR on your phone.</string>
+    <string name="ob2_step3">On the other phone, scan the QR or type the code.</string>
+    <string name="ob_step_number">Step %1$d: %2$s</string>
+    <string name="ob3_title">Allow what BigSend needs</string>
+    <string name="ob3_intro">BigSend asks only for what it needs. You can skip this and allow things later.</string>
+    <string name="ob_nearby_title">Nearby devices</string>
+    <string name="ob_nearby_why">Lets your phone connect directly to the other phone over Wi-Fi. It is not used to find where you are.</string>
+    <string name="ob_location_title">Location (only for Wi-Fi)</string>
+    <string name="ob_location_why">Android 12 and older need this to make the direct Wi-Fi link. BigSend never uses it to find where you are, and never saves it.</string>
+    <string name="ob_camera_title">Camera</string>
+    <string name="ob_camera_why">Only to scan the QR code on the other phone. Nothing is recorded.</string>
+    <string name="ob_notif_title">Notifications</string>
+    <string name="ob_notif_why">To show progress while the app is closed.</string>
+    <string name="ob_allow">Allow</string>
+    <string name="ob_not_now">Not now</string>
+    <string name="ob_granted">Allowed</string>
+    <string name="ob_skipped">Skipped. You can allow it later.</string>
+    <string name="ob_denied_nearby">Without this, you cannot connect to another phone.</string>
+    <string name="ob_denied_camera">Without this, you cannot scan the QR code. You can still type the code.</string>
+    <string name="ob_denied_notif">Without this, you will not see progress when the app is closed.</string>
+    <string name="ob_blocked">This was turned off for good. To allow it, open settings.</string>
+    <string name="ob_open_settings">Open settings</string>
+    <string name="send_choose_folder">Send a folder</string>
+    <string name="settings_save_title">Save received files to</string>
+    <string name="save_downloads">Downloads</string>
+    <string name="save_gallery">Gallery (photos and videos)</string>
+    <string name="save_folder">A folder I choose</string>
+    <string name="save_app">BigSend’s own folder</string>
+    <string name="save_pick_folder">Choose folder…</string>
+    <string name="save_folder_chosen">Folder chosen</string>
+</resources>
