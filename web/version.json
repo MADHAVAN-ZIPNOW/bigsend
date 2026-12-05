@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7.0",
-  "apkUrl": "https://bigsend-download.onrender.com/BigSend-7.apk",
-  "sha256": "540b5c578493bebd277326bbefc2fc021f9db9dbb5597267510ee1dee360825c",
-  "notes": "Update test build."
+  "versionCode": 8,
+  "versionName": "0.7.1",
+  "apkUrl": "https://bigsend-download.onrender.com/BigSend-8.apk",
+  "sha256": "6cfecc6ac5912988741810e3167692167ded9f055cc2df0035165da665cec57b",
+  "notes": "Shows the error on screen if the app closes unexpectedly."
 }
