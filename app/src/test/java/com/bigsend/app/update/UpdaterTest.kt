@@ -21,4 +21,10 @@ class UpdaterTest {
         assertNull(Updater.parse("not json"))
         assertNull(Updater.parse("""{"versionCode":5}"""))
     }
+
+    @Test fun readUpToStopsAtTheLimitAndHandlesShortInput() {
+        assertEquals(10, Updater.readUpTo(java.io.ByteArrayInputStream(ByteArray(100)), 10).size)
+        assertEquals(5, Updater.readUpTo(java.io.ByteArrayInputStream(ByteArray(5)), 64 * 1024).size)
+        assertEquals(0, Updater.readUpTo(java.io.ByteArrayInputStream(ByteArray(0)), 10).size)
+    }
 }

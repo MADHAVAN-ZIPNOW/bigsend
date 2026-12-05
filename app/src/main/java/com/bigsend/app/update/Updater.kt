@@ -35,6 +35,13 @@ object Updater {
         UpdateInfo(j.getInt("versionCode"), j.optString("versionName", "").take(40), apk, sha.lowercase(), j.optString("notes", "").take(600))
     }.getOrNull()
 
+    /** Reads at most [max] bytes (works on every Android version). */
+    internal fun readUpTo(ins: java.io.InputStream, max: Int): ByteArray {
+        val out = java.io.ByteArrayOutputStream(); val buf = ByteArray(8192)
+        while (out.size() < max) { val r = ins.read(buf, 0, minOf(buf.size, max - out.size())); if (r < 0) break; out.write(buf, 0, r) }
+        return out.toByteArray()
+    }
+
     /** @return the update if one newer than [currentCode] exists, else null. Throws IOException if offline. */
     suspend fun check(url: String, currentCode: Int): UpdateInfo? = withContext(Dispatchers.IO) {
         require(url.startsWith("https://")) { "update address must be https" }
@@ -42,7 +49,7 @@ object Updater {
         c.connectTimeout = 8_000; c.readTimeout = 8_000; c.useCaches = false
         try {
             if (c.responseCode != 200) throw IOException("update server answered ${c.responseCode}")
-            val text = c.inputStream.use { it.readNBytes(64 * 1024).toString(Charsets.UTF_8) }
+            val text = c.inputStream.use { readUpTo(it, 64 * 1024).toString(Charsets.UTF_8) }   // not readNBytes: that needs Java 11, missing on Android 10 and 11
             parse(text)?.takeIf { it.versionCode > currentCode }
         } finally { c.disconnect() }
     }

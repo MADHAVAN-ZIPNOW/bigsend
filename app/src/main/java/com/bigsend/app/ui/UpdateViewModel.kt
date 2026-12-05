@@ -38,7 +38,7 @@ class UpdateViewModel(app: Application) : AndroidViewModel(app) {
                 val info = Updater.check(BuildConfig.UPDATE_URL, BuildConfig.VERSION_CODE)
                 state.update { it.copy(checking = false, available = info, dismissed = false,
                     message = if (manual && info == null) "You have the latest version (${BuildConfig.VERSION_NAME})." else null) }
-            } catch (e: Exception) {
+            } catch (e: Throwable) {
                 if (e is kotlinx.coroutines.CancellationException) throw e
                 state.update { it.copy(checking = false, message = if (manual) "Couldn't check for updates. Are you online?" else null) }
             }
