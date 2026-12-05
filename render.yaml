@@ -1,0 +1,12 @@
+services:
+  - type: web
+    runtime: static
+    name: bigsend-download
+    staticPublishPath: ./web
+    headers:
+      - path: /*.apk
+        name: Content-Type
+        value: application/vnd.android.package-archive
+      - path: /version.json
+        name: Cache-Control
+        value: no-cache

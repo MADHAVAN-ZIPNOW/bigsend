@@ -1,0 +1,7 @@
+{
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "apkUrl": "https://bigsend-download.onrender.com/BigSend-6.apk",
+  "sha256": "5d1a7fd9ca7dfba8049a2e01cebf21a44bd2878dfba1ef03453d44aa4782a949",
+  "notes": "Update check built in; transfer stall fix; PC and phone transfer."
+}
