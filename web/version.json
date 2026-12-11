@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.7.3",
-  "apkUrl": "https://bigsend-download.onrender.com/BigSend-10.apk",
-  "sha256": "65317ca328384ec69ff9695e56d9351e07ee90b568e84cf3b61d7e0d0590bbe2",
-  "notes": "Fixes the app closing on start on Android 11 and older."
+  "versionCode": 11,
+  "versionName": "0.11.0",
+  "apkUrl": "https://bigsend-download-ekmc.onrender.com/BigSend-11.apk",
+  "sha256": "e63bc84e3d53087d9b7f588518cb6f1b5401e4ddce135c5877cf03f0a3435918",
+  "notes": "New server address. Install this once; later updates arrive in the app."
 }
